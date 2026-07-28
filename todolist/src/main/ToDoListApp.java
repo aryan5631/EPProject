@@ -25,7 +25,7 @@ public class ToDoListApp {
         scanner = new Scanner(System.in);
 
         System.out.println("╔════════════════════════════════════════╗");
-        System.out.println("║   Welcome to ToDo         ║");
+        System.out.println("║   Welcome to  APP      ║");
         System.out.println("╚════════════════════════════════════════╝");
 
         // Start reminder thread
@@ -55,7 +55,7 @@ public class ToDoListApp {
                         case 8: generateReport(); break;
                         case 9: 
                             running = false;
-                            System.out.println("Thank you for using ToDo List Manager!");
+                            System.out.println("Thank you for using  List Manager!");
                             break;
                         default:
                             System.out.println("Invalid choice. Please try again.");

@@ -92,7 +92,7 @@ public class ToDoListApp {
                 System.out.print("Email: ");
                 String email = scanner.nextLine();
                 currentUser = userService.registerUser(username, password, email);
-                System.out.println("Registration successful! Welcome, " + currentUser.getUsername());
+                System.out.println("Registration successful!, " + currentUser.getUsername());
                 return true;
             }
         } catch (UserNotFoundException | DuplicateUserException e) {

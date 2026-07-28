@@ -25,7 +25,7 @@ public class ToDoListApp {
         scanner = new Scanner(System.in);
 
         System.out.println("╔════════════════════════════════════════╗");
-        System.out.println("║   Welcome to ToDo List Manager         ║");
+        System.out.println("║   Welcome to ToDo         ║");
         System.out.println("╚════════════════════════════════════════╝");
 
         // Start reminder thread
